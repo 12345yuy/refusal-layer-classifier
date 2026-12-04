@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Local data that should not be committed
+evidence.json
+refusal-config.yaml

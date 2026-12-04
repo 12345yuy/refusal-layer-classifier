@@ -1,0 +1,24 @@
+# Example configuration for refusal‑layer‑classifier.
+# ----------------------------------------------------------------------
+# Never commit real identifiers or credentials in this file.
+# ----------------------------------------------------------------------
+layers:
+  file:
+    signals:
+      - "unreadable_path"
+      - "unwritable_path"
+  system:
+    signals:
+      - "timeout"
+      - "resource_exhausted"
+  platform:
+    signals:
+      - "policy_denied"
+      - "403"
+example_evidence:
+  file_editable: true          # bool or null
+  execution_blocked: true      # bool or null
+  error_text: "policy_denied"  # string
+  signals:
+    - "policy_denied"
+    - "example_signal"
